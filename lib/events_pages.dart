@@ -114,9 +114,7 @@ class _MyEventsScreenState extends State<MyEventsScreen> {
       ),
       bottomNavigationBar: CustomBottomNavBar(
         currentIndex: 1,
-        onTap: (index) {
-          // TODO: wire this properly when nav is ready
-        },
+        onTap: (index) {},
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _handleAddEvent,
